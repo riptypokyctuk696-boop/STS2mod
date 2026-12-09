@@ -1,0 +1,5 @@
+{
+  "STS2MOD-HUAXUE_POWER.title": "化血",
+  "STS2MOD-HUAXUE_POWER.description": "每当你失去生命值时，抽1张牌。",
+  "STS2MOD-HUAXUE_POWER.smartDescription": "每当你失去生命值时，抽[blue]{Amount}[/blue]张牌。"
+}

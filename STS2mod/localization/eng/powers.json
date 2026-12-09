@@ -1,0 +1,5 @@
+{
+  "STS2MOD-HUAXUE_POWER.title": "Blood Transmutation",
+  "STS2MOD-HUAXUE_POWER.description": "Whenever you lose HP, draw 1 card.",
+  "STS2MOD-HUAXUE_POWER.smartDescription": "Whenever you lose HP, draw [blue]{Amount}[/blue] {Amount:plural:card|cards}."
+}

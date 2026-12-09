@@ -1,0 +1,17 @@
+{
+  "id": "STS2mod",
+  "name": "化血与混沌形态 / Blood & Chaos Form",
+  "author": "riptypokyctuk696-boop",
+  "description": "Ironclad Huaxue Power and an extra Orobas Ancient relic reward granting Chaos Form+.",
+  "version": "v0.1.0",
+  "min_game_version": "0.114.0",
+  "has_dll": true,
+  "has_pck": true,
+  "affects_gameplay": true,
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.4.9"
+    }
+  ]
+}
