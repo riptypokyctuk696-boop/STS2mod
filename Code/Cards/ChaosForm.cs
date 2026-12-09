@@ -13,7 +13,8 @@ using MegaCrit.Sts2.Core.Models.Cards;
 namespace STS2mod.Code.Cards;
 
 // Only Chaos Form+ is awarded by the Orobas relic.
-// Upgrading this card grants Innate; the generated Form is always upgraded.
+// The base card generates a normal Form. Chaos Form+ gains Innate and
+// upgrades the generated Form before granting free play for this turn.
 [Pool(typeof(ColorlessCardPool))]
 public sealed class ChaosForm : CustomCardModel
 {
@@ -58,7 +59,8 @@ public sealed class ChaosForm : CustomCardModel
         // Create in the combat state so the new card has the correct owner,
         // scope, and generated-card history.
         CardModel generated = Owner.Creature.CombatState.CreateCard(selected, Owner);
-        CardCmd.Upgrade(generated);
+        if (IsUpgraded)
+            CardCmd.Upgrade(generated);
         generated.SetToFreeThisTurn(); // Energy AND stars, this turn only.
         await CardPileCmd.AddGeneratedCardToCombat(generated, PileType.Hand, Owner);
     }

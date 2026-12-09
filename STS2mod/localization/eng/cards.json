@@ -3,6 +3,6 @@
   "STS2MOD-HUAXUE.description": "Whenever you lose HP, draw 1 card.",
   "STS2MOD-HUAXUE.flavor": "With every drop, the mind grows clearer.",
   "STS2MOD-CHAOS_FORM.title": "Chaos Form",
-  "STS2MOD-CHAOS_FORM.description": "Add an [gold]upgraded[/gold] random [gold]Form[/gold] card from another character to your hand. It is [gold]free to play[/gold] this turn.",
+  "STS2MOD-CHAOS_FORM.description": "Add 1 random{IfUpgraded:show: [gold]Upgraded[/gold]} [gold]Form[/gold] card from another character into your [gold]Hand[/gold]. It is [gold]free to play[/gold] this turn.",
   "STS2MOD-CHAOS_FORM.flavor": "Every form is another possibility."
 }

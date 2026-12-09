@@ -3,6 +3,6 @@
   "STS2MOD-HUAXUE.description": "每当你失去生命值时，抽1张牌。",
   "STS2MOD-HUAXUE.flavor": "血液流淌，意识愈发清明。",
   "STS2MOD-CHAOS_FORM.title": "混沌形态",
-  "STS2MOD-CHAOS_FORM.description": "将1张随机的其他职业的[gold]形态[/gold]牌的[gold]升级[/gold]版加入手牌。本回合[gold]免费打出[/gold]。",
+  "STS2MOD-CHAOS_FORM.description": "将1张随机的其他职业{IfUpgraded:show:[gold]升级过的[/gold]}[gold]形态[/gold]牌加入你的手牌。本回合[gold]免费打出[/gold]。",
   "STS2MOD-CHAOS_FORM.flavor": "每一种形态，都只是另一种可能。"
 }

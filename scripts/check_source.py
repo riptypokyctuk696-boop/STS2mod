@@ -22,7 +22,8 @@ tests = {
     "draws per HP loss event": "CardPileCmd.Draw(new ThrowingPlayerChoiceContext(), Amount, player)" in power,
     "Chaos Form is 3-cost Ancient Skill": "base(3, CardType.Skill, CardRarity.Ancient" in form,
     "Chaos Form upgraded is Innate": "OnUpgrade()" in form and "AddKeyword(CardKeyword.Innate)" in form,
-    "generated card upgraded": "CardCmd.Upgrade(generated)" in form,
+    "base Form is not upgraded": "if (IsUpgraded)\n            CardCmd.Upgrade(generated);" in form,
+    "generated Form is upgraded only by Chaos Form+": form.count("CardCmd.Upgrade(generated)") == 1,
     "free this turn": "generated.SetToFreeThisTurn()" in form,
     "proper generated hand addition": "CardPileCmd.AddGeneratedCardToCombat(generated, PileType.Hand, Owner)" in form,
     "excludes current class": "c.Pool.Id != Owner.Character.CardPool.Id" in form,
@@ -43,6 +44,7 @@ for locale in ("zhs","eng"):
     cards=json.loads(read(f"STS2mod/localization/{locale}/cards.json"))
     tests[f"{locale} both card descriptions"]= all(k in cards for k in (
         "STS2MOD-HUAXUE.description","STS2MOD-CHAOS_FORM.description"))
+    tests[f"{locale} conditional upgraded text"] = "{IfUpgraded:show:" in cards["STS2MOD-CHAOS_FORM.description"]
     relics=json.loads(read(f"STS2mod/localization/{locale}/relics.json"))
     tests[f"{locale} reward text"] = "STS2MOD-CHAOS_REVELATION.description" in relics
 
